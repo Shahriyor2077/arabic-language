@@ -54,22 +54,22 @@ export default function Teachers() {
 
                 <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8">
                     {teachers.map((teacher) => (
-                        <div key={teacher.id} className="bg-white rounded-2xl p-6 text-center shadow-lg hover:shadow-2xl transition-all duration-500 hover:-translate-y-4 hover:rotate-2 group">
-                            <div className={`w-20 h-20 ${teacher.bgColor} rounded-full flex items-center justify-center mx-auto mb-4 group-hover:scale-125 group-hover:rotate-12 transition-all duration-500`}>
-                                <span className="text-white text-2xl font-bold group-hover:scale-110 transition-transform duration-300">
+                        <div key={teacher.id} className="bg-white rounded-2xl p-6 text-center shadow-lg hover:shadow-xl transition-shadow">
+                            <div className={`w-20 h-20 ${teacher.bgColor} rounded-full flex items-center justify-center mx-auto mb-4`}>
+                                <span className="text-white text-2xl font-bold">
                                     {teacher.initials}
                                 </span>
                             </div>
 
-                            <h3 className="text-xl font-bold text-gray-900 mb-2 group-hover:text-blue-600 transition-colors duration-300">
+                            <h3 className="text-xl font-bold text-gray-900 mb-2">
                                 {teacher.name}
                             </h3>
 
-                            <p className="text-blue-500 font-medium mb-2 group-hover:scale-105 transition-transform duration-300">
+                            <p className="text-blue-500 font-medium mb-2">
                                 {teacher.specialty}
                             </p>
 
-                            <p className="text-gray-600 text-sm mb-4 group-hover:text-gray-700 transition-colors duration-300">
+                            <p className="text-gray-600 text-sm mb-4">
                                 {teacher.experience}
                             </p>
 
@@ -78,8 +78,7 @@ export default function Teachers() {
                                     <Star
                                         key={index}
                                         size={16}
-                                        className="text-yellow-400 fill-current hover:scale-125 hover:rotate-12 transition-all duration-300"
-                                        style={{ animationDelay: `${index * 100}ms` }}
+                                        className="text-yellow-400 fill-current"
                                     />
                                 ))}
                             </div>
@@ -93,7 +92,7 @@ export default function Teachers() {
                     </p>
                     <button
                         onClick={() => document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" })}
-                        className="bg-gradient-to-r from-blue-500 to-blue-600 text-white px-8 py-3 rounded-full font-semibold hover:shadow-lg hover:scale-105 transition-all duration-300 flex items-center justify-center gap-2 mx-auto"
+                        className="bg-gradient-to-r from-blue-500 to-blue-600 text-white px-8 py-3 rounded-full font-semibold hover:shadow-lg transition-shadow flex items-center justify-center gap-2 mx-auto"
                     >
                         <Phone size={18} />
                         Biz bilan bog'laning

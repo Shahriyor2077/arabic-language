@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
-import logo1 from "../assets/logo1.svg";
+import logos from "../assets/logos.png";
 
 function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
@@ -17,16 +17,16 @@ function Navbar() {
     <nav className="fixed top-0 left-0 right-0 z-50 bg-white/90 backdrop-blur-2xl border-b border-sky-100/60 px-4 md:px-8 py-3.5 shadow-[0_8px_40px_rgba(14,165,233,0.12)] transition-all duration-300">
       <div className="max-w-7xl mx-auto flex justify-between items-center">
         <img
-          src={logo1}
+          src={logos}
           alt="Arab tili markazi"
-          className="h-11 md:h-12 w-auto drop-shadow-md hover:scale-110 hover:rotate-3 transition-all duration-500"
+          className="h-9 md:h-11 w-auto drop-shadow-md"
         />
 
         <ul className="hidden md:flex gap-8 text-gray-600 font-medium">
           <li>
             <button
               onClick={() => scrollToSection("home")}
-              className="hover:text-sky-500 transition-all duration-300 relative after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-sky-500 after:transition-all hover:after:w-full"
+              className="hover:text-sky-500 transition-colors"
             >
               Bosh sahifa
             </button>
@@ -34,7 +34,7 @@ function Navbar() {
           <li>
             <button
               onClick={() => scrollToSection("about")}
-              className="hover:text-sky-500 transition-all duration-300 relative after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-sky-500 after:transition-all hover:after:w-full"
+              className="hover:text-sky-500 transition-colors"
             >
               Biz haqimizda
             </button>
@@ -42,7 +42,7 @@ function Navbar() {
           <li>
             <button
               onClick={() => scrollToSection("courses")}
-              className="hover:text-sky-500 transition-all duration-300 relative after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-sky-500 after:transition-all hover:after:w-full"
+              className="hover:text-sky-500 transition-colors"
             >
               Kurslar
             </button>
@@ -50,7 +50,7 @@ function Navbar() {
           <li>
             <button
               onClick={() => scrollToSection("teachers")}
-              className="hover:text-sky-500 transition-all duration-300 relative after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-sky-500 after:transition-all hover:after:w-full"
+              className="hover:text-sky-500 transition-colors"
             >
               Ustozlar
             </button>
@@ -58,7 +58,7 @@ function Navbar() {
           <li>
             <button
               onClick={() => scrollToSection("faq")}
-              className="hover:text-sky-500 transition-all duration-300 relative after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-sky-500 after:transition-all hover:after:w-full"
+              className="hover:text-sky-500 transition-colors"
             >
               FAQ
             </button>
@@ -66,7 +66,7 @@ function Navbar() {
           <li>
             <button
               onClick={() => scrollToSection("testimonials")}
-              className="hover:text-sky-500 transition-all duration-300 relative after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-sky-500 after:transition-all hover:after:w-full"
+              className="hover:text-sky-500 transition-colors"
             >
               Sharhlar
             </button>
@@ -74,7 +74,7 @@ function Navbar() {
           <li>
             <button
               onClick={() => scrollToSection("contact")}
-              className="hover:text-sky-500 transition-all duration-300 relative after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-sky-500 after:transition-all hover:after:w-full"
+              className="hover:text-sky-500 transition-colors"
             >
               Bog'lanish
             </button>
@@ -83,7 +83,7 @@ function Navbar() {
 
         <button
           onClick={() => scrollToSection("contact")}
-          className="hidden md:block bg-gradient-to-r from-sky-500 via-sky-400 to-blue-500 text-white px-8 py-3 rounded-full shadow-[0_4px_24px_rgba(14,165,233,0.35)] hover:shadow-[0_8px_40px_rgba(14,165,233,0.5)] hover:scale-105 hover:-translate-y-0.5 transition-all duration-300 font-semibold"
+          className="hidden md:block bg-gradient-to-r from-sky-500 via-sky-400 to-blue-500 text-white px-8 py-3 rounded-full shadow-lg hover:shadow-xl transition-shadow font-semibold"
         >
           Bog'lanish
         </button>

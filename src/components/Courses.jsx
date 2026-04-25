@@ -1,4 +1,4 @@
-import { BookOpen, Users, MessageCircle, Clock, Mail, UserPlus, Phone, DollarSign } from "lucide-react";
+import { BookOpen, Users, MessageCircle, Clock, Mail, UserPlus, Phone } from "lucide-react";
 
 export default function Courses() {
     const courses = [
@@ -81,8 +81,7 @@ export default function Courses() {
                                         <span>{course.duration}</span>
                                     </div>
                                     <div className="flex items-center gap-1">
-                                        <DollarSign size={16} className="text-green-600" />
-                                        <span>{course.price}</span>
+                                        <span className="font-semibold text-green-600">{course.price}</span>
                                     </div>
                                 </div>
 

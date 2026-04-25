@@ -8,7 +8,7 @@ export default function Hero() {
       className="relative min-h-screen flex items-center justify-center text-white overflow-hidden pt-20"
     >
       <div
-        className="absolute inset-0 bg-cover bg-center scale-110 blur-xs animate-[zoom_20s_ease-in-out_infinite_alternate]"
+        className="absolute inset-0 bg-cover bg-center"
         style={{ backgroundImage: `url(${bg})` }}
       />
 
@@ -31,14 +31,14 @@ export default function Hero() {
           metodlar bilan.
         </p>
 
-        <div className="flex flex-col md:flex-row gap-5 justify-center mt-10 animate-[fadeInUp_0.8s_ease-out_0.4s_both]">
+        <div className="flex flex-col md:flex-row gap-5 justify-center mt-10">
           <button
             onClick={() =>
               document
                 .getElementById("contact")
                 ?.scrollIntoView({ behavior: "smooth" })
             }
-            className="bg-gradient-to-r from-sky-500 via-sky-400 to-blue-500 px-10 py-4 rounded-full hover:shadow-[0_8px_40px_rgba(14,165,233,0.6)] transition-all font-bold shadow-[0_4px_24px_rgba(14,165,233,0.4)] hover:scale-105 hover:-translate-y-1 text-lg flex items-center justify-center gap-2"
+            className="bg-gradient-to-r from-sky-500 via-sky-400 to-blue-500 px-10 py-4 rounded-full hover:shadow-xl transition-shadow font-bold shadow-lg text-lg flex items-center justify-center gap-2"
           >
             <Phone size={20} />
             Bog'lanish
@@ -49,7 +49,7 @@ export default function Hero() {
                 .getElementById("about")
                 ?.scrollIntoView({ behavior: "smooth" })
             }
-            className="bg-white/95 backdrop-blur-md px-10 py-4 rounded-full hover:bg-white transition-all font-bold border-2 border-white/70 text-gray-800 hover:scale-105 hover:-translate-y-1 shadow-lg text-lg flex items-center justify-center gap-2"
+            className="bg-white/95 backdrop-blur-md px-10 py-4 rounded-full hover:bg-white transition-colors font-bold border-2 border-white/70 text-gray-800 shadow-lg text-lg flex items-center justify-center gap-2"
           >
             <Info size={20} />
             Batafsil ma'lumot
