@@ -38,7 +38,7 @@ export default function Hero() {
                 .getElementById("contact")
                 ?.scrollIntoView({ behavior: "smooth" })
             }
-            className="bg-gradient-to-r from-sky-500 via-sky-400 to-blue-500 px-10 py-4 rounded-full hover:shadow-xl transition-shadow font-bold shadow-lg text-lg flex items-center justify-center gap-2"
+            className="bg-gradient-to-r from-sky-500 via-sky-400 to-blue-500 px-10 py-4 rounded-full hover:shadow-2xl hover:scale-110 transition-all duration-300 font-bold shadow-lg text-lg flex items-center justify-center gap-2"
           >
             <Phone size={20} />
             Bog'lanish
@@ -49,7 +49,7 @@ export default function Hero() {
                 .getElementById("about")
                 ?.scrollIntoView({ behavior: "smooth" })
             }
-            className="bg-white/95 backdrop-blur-md px-10 py-4 rounded-full hover:bg-white transition-colors font-bold border-2 border-white/70 text-gray-800 shadow-lg text-lg flex items-center justify-center gap-2"
+            className="bg-white/95 backdrop-blur-md px-10 py-4 rounded-full hover:bg-white hover:scale-110 transition-all duration-300 font-bold border-2 border-white/70 text-gray-800 shadow-lg text-lg flex items-center justify-center gap-2"
           >
             <Info size={20} />
             Batafsil ma'lumot

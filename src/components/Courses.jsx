@@ -57,11 +57,15 @@ export default function Courses() {
                 </div>
 
                 <div className="grid gap-6 md:gap-8 md:grid-cols-2">
-                    {courses.map((course) => (
-                        <div key={course.id} className="bg-white rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-500 overflow-hidden border border-gray-100 group hover:-translate-y-4 hover:rotate-1">
+                    {courses.map((course, index) => (
+                        <div
+                            key={course.id}
+                            className="bg-white rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-500 overflow-hidden border border-gray-100 group hover:-translate-y-2 hover:scale-105"
+                            style={{ animationDelay: `${index * 100}ms` }}
+                        >
                             <div className={`${course.color} p-6 relative group-hover:scale-105 transition-transform duration-300`}>
                                 <div className="flex justify-between items-start mb-4">
-                                    <span className="text-sm font-medium text-blue-600 bg-white/80 px-3 py-1 rounded-full group-hover:scale-110 group-hover:rotate-3 transition-all duration-300">
+                                    <span className="text-sm font-medium text-blue-600 bg-white/80 px-3 py-1 rounded-full group-hover:scale-110 transition-all duration-300">
                                         {course.level}
                                     </span>
                                     <div className="bg-white/20 p-2 rounded-xl group-hover:scale-125 group-hover:rotate-12 transition-all duration-500">
@@ -71,17 +75,17 @@ export default function Courses() {
                             </div>
 
                             <div className="p-6">
-                                <h3 className="text-xl font-bold text-gray-900 mb-3">
+                                <h3 className="text-xl font-bold text-gray-900 mb-3 group-hover:text-blue-600 transition-colors">
                                     {course.title}
                                 </h3>
 
                                 <div className="flex items-center gap-4 mb-4 text-sm text-gray-600">
-                                    <div className="flex items-center gap-1">
+                                    <div className="flex items-center gap-1 group-hover:scale-110 transition-transform">
                                         <Clock size={16} />
                                         <span>{course.duration}</span>
                                     </div>
                                     <div className="flex items-center gap-1">
-                                        <span className="font-semibold text-green-600">{course.price}</span>
+                                        <span className="font-semibold text-green-600 group-hover:scale-110 transition-transform">{course.price}</span>
                                     </div>
                                 </div>
 
@@ -92,14 +96,14 @@ export default function Courses() {
                                 <div className="flex gap-3">
                                     <button
                                         onClick={() => document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" })}
-                                        className="flex-1 bg-gray-100 text-gray-700 py-2 px-4 rounded-xl font-medium hover:bg-gray-200 transition-colors flex items-center justify-center gap-2"
+                                        className="flex-1 bg-gray-100 text-gray-700 py-2 px-4 rounded-xl font-medium hover:bg-gray-200 hover:scale-105 transition-all flex items-center justify-center gap-2"
                                     >
                                         <Mail size={16} />
                                         Xabar yuborish
                                     </button>
                                     <button
                                         onClick={() => document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" })}
-                                        className="flex-1 bg-blue-500 text-white py-2 px-4 rounded-xl font-medium hover:bg-blue-600 transition-colors flex items-center justify-center gap-2"
+                                        className="flex-1 bg-blue-500 text-white py-2 px-4 rounded-xl font-medium hover:bg-blue-600 hover:scale-105 hover:shadow-lg transition-all flex items-center justify-center gap-2"
                                     >
                                         <UserPlus size={16} />
                                         Ro'yxatdan o'tish

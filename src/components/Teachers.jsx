@@ -54,14 +54,14 @@ export default function Teachers() {
 
                 <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8">
                     {teachers.map((teacher) => (
-                        <div key={teacher.id} className="bg-white rounded-2xl p-6 text-center shadow-lg hover:shadow-xl transition-shadow">
-                            <div className={`w-20 h-20 ${teacher.bgColor} rounded-full flex items-center justify-center mx-auto mb-4`}>
+                        <div key={teacher.id} className="bg-white rounded-2xl p-6 text-center shadow-lg hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 hover:scale-105 group">
+                            <div className={`w-20 h-20 ${teacher.bgColor} rounded-full flex items-center justify-center mx-auto mb-4 group-hover:scale-110 group-hover:rotate-12 transition-all duration-300`}>
                                 <span className="text-white text-2xl font-bold">
                                     {teacher.initials}
                                 </span>
                             </div>
 
-                            <h3 className="text-xl font-bold text-gray-900 mb-2">
+                            <h3 className="text-xl font-bold text-gray-900 mb-2 group-hover:text-blue-500 transition-colors">
                                 {teacher.name}
                             </h3>
 
@@ -78,7 +78,8 @@ export default function Teachers() {
                                     <Star
                                         key={index}
                                         size={16}
-                                        className="text-yellow-400 fill-current"
+                                        className="text-yellow-400 fill-current group-hover:scale-125 transition-transform"
+                                        style={{ transitionDelay: `${index * 50}ms` }}
                                     />
                                 ))}
                             </div>
@@ -92,7 +93,7 @@ export default function Teachers() {
                     </p>
                     <button
                         onClick={() => document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" })}
-                        className="bg-gradient-to-r from-blue-500 to-blue-600 text-white px-8 py-3 rounded-full font-semibold hover:shadow-lg transition-shadow flex items-center justify-center gap-2 mx-auto"
+                        className="bg-gradient-to-r from-blue-500 to-blue-600 text-white px-8 py-3 rounded-full font-semibold hover:shadow-lg hover:scale-105 transition-all duration-300 flex items-center justify-center gap-2 mx-auto"
                     >
                         <Phone size={18} />
                         Biz bilan bog'laning
