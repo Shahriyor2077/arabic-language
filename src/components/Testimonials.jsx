@@ -31,7 +31,6 @@ export default function Testimonials() {
                     />
                 </div>
 
-
                 <div className="mt-16 grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
                     <div className="bg-white/80 backdrop-blur-sm p-6 rounded-2xl shadow-md hover:shadow-xl transition-all hover:-translate-y-2 hover:rotate-1 hover:scale-105 group">
                         <div className="text-3xl font-bold text-sky-500 mb-2 group-hover:scale-125 group-hover:text-sky-600 transition-all duration-300">98%</div>
