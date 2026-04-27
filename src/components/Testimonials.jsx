@@ -1,6 +1,5 @@
 import img17 from "../assets/17.png";
 import img18 from "../assets/18.png";
-import { UserPlus } from "lucide-react";
 
 export default function Testimonials() {
     return (
