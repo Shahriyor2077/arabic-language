@@ -36,7 +36,7 @@ export default function Testimonials() {
                         <p className="text-gray-600 text-sm">Qoniqish darajasi</p>
                     </div>
                     <div className="bg-white/80 backdrop-blur-sm p-6 rounded-2xl shadow-md hover:shadow-xl transition-all hover:-translate-y-2 hover:-rotate-1 hover:scale-105 group">
-                        <div className="text-3xl font-bold text-sky-500 mb-2 group-hover:scale-125 group-hover:text-sky-600 transition-all duration-300">500+</div>
+                        <div className="text-3xl font-bold text-sky-500 mb-2 group-hover:scale-125 group-hover:text-sky-600 transition-all duration-300">6300+</div>
                         <p className="text-gray-600 text-sm">Mamnun o'quvchilar</p>
                     </div>
                     <div className="bg-white/80 backdrop-blur-sm p-6 rounded-2xl shadow-md hover:shadow-xl transition-all hover:-translate-y-2 hover:rotate-1 hover:scale-105 group">

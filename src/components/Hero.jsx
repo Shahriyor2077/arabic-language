@@ -61,7 +61,7 @@ export default function Hero() {
             <div className="flex items-center justify-center w-12 h-12 md:w-16 md:h-16 bg-white/10 rounded-full mb-2 md:mb-3">
               <GraduationCap size={20} className="md:w-6 md:h-6" />
             </div>
-            <div className="text-xl md:text-2xl font-bold">500+</div>
+            <div className="text-xl md:text-2xl font-bold">6300+</div>
             <p className="text-gray-300 text-xs md:text-sm">O'quvchilar</p>
           </div>
 
@@ -69,15 +69,15 @@ export default function Hero() {
             <div className="flex items-center justify-center w-12 h-12 md:w-16 md:h-16 bg-white/10 rounded-full mb-2 md:mb-3">
               <Users size={20} className="md:w-6 md:h-6" />
             </div>
-            <div className="text-xl md:text-2xl font-bold">15+</div>
-            <p className="text-gray-300 text-xs md:text-sm">Ustozlar</p>
+            <div className="text-xl md:text-2xl font-bold">30+</div>
+            <p className="text-gray-300 text-xs md:text-sm">Professionallar</p>
           </div>
 
           <div className="flex flex-col items-center text-center">
             <div className="flex items-center justify-center w-12 h-12 md:w-16 md:h-16 bg-white/10 rounded-full mb-2 md:mb-3">
               <BookOpen size={20} className="md:w-6 md:h-6" />
             </div>
-            <div className="text-xl md:text-2xl font-bold">4</div>
+            <div className="text-xl md:text-2xl font-bold">5</div>
             <p className="text-gray-300 text-xs md:text-sm">Kurslar</p>
           </div>
         </div>

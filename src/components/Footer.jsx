@@ -8,7 +8,7 @@ export default function Footer() {
                     <div>
                         <h3 className="text-xl font-bold mb-4">Arab tili markazi</h3>
                         <p className="text-sky-100 text-sm leading-relaxed">
-                            Biz 2018-yildan beri faoliyat yuritamiz va 500+ o'quvchiga
+                            Biz 2018-yildan beri faoliyat yuritamiz va 6300+ o'quvchiga
                             sifatli arab tili ta'limini taqdim etamiz.
                         </p>
                     </div>
@@ -81,7 +81,7 @@ export default function Footer() {
                         </p>
                         <div className="flex gap-3">
                             <a
-                                href="https://instagram.com/accademy_arabic"
+                                href="https://www.instagram.com/academy_arabic?igsh=MTQxazF4eXZmbHd5ZA=="
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="w-11 h-11 bg-sky-700 hover:bg-pink-600 rounded-full flex items-center justify-center transition-all hover:scale-110 shadow-lg"
@@ -96,7 +96,7 @@ export default function Footer() {
                                 </svg>
                             </a>
                             <a
-                                href="https://t.me/accademy_arabic"
+                                href="https://t.me/academy_of_arabic"
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="w-11 h-11 bg-sky-700 hover:bg-sky-500 rounded-full flex items-center justify-center transition-all hover:scale-110 shadow-lg"
@@ -111,7 +111,7 @@ export default function Footer() {
                                 </svg>
                             </a>
                             <a
-                                href="https://youtube.com/@academy_arabic"
+                                href="https://youtube.com/@academyofarabic?si=iRy8zW89EyqhxB0N"
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="w-11 h-11 bg-sky-700 hover:bg-red-600 rounded-full flex items-center justify-center transition-all hover:scale-110 shadow-lg"

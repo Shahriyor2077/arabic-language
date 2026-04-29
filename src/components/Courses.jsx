@@ -4,41 +4,51 @@ export default function Courses() {
     const courses = [
         {
             id: 1,
-            title: "Boshlang'ich arabcha",
-            duration: "3 oy",
+            title: "Arab tili fonetikasi",
+            duration: "2 oy",
             price: "500,000 so'm",
-            description: "Arab tili alifbosi, o'qish va yozish asoslarini o'rganish uchun mo'ljallangan kurs.",
+            description: "Arab tilining to'g'ri talaffuzi, harflar va tovushlarni mukammal o'rganish uchun mo'ljallangan kurs.",
             icon: <BookOpen className="text-blue-500" size={32} />,
-            level: "A1-A2",
+            level: "A1",
             color: "bg-blue-100"
         },
         {
             id: 2,
-            title: "O'rta daraja",
+            title: "Arab tili grammatikasi",
             duration: "4 oy",
             price: "700,000 so'm",
-            description: "Grammatika va suhbat ko'nikmalarini chuqurlashtirish. Murakkab matnlarni tushunish.",
+            description: "Arab tili grammatikasini chuqur o'rganish: ot, fe'l, gap tuzilishi va boshqa qoidalar.",
             icon: <Users className="text-blue-500" size={32} />,
-            level: "B1-B2",
+            level: "A2-B2",
             color: "bg-blue-100"
         },
         {
             id: 3,
-            title: "Suhbat arabchasi",
-            duration: "3 oy",
-            price: "550,000 so'm",
-            description: "Faqat muloqotga yo'naltirilgan intensiv darslar. Erkin gaplashish ko'nikmasi.",
+            title: "Online arab tili fonetikasi",
+            duration: "2 oy",
+            price: "400,000 so'm",
+            description: "Fonetika kursining onlayn versiyasi — uydan turib qulay va samarali o'rganish imkoniyati.",
             icon: <MessageCircle className="text-blue-500" size={32} />,
-            level: "B1",
+            level: "A1",
             color: "bg-blue-100"
         },
         {
             id: 4,
-            title: "Intensiv kurs",
-            duration: "2 oy",
-            price: "800,000 so'm",
-            description: "Qisqa vaqt ichida maksimal natijaga erishishni xohlovchilar uchun tezlashtirilgan dastur.",
+            title: "Online arab tili grammatikasi",
+            duration: "4 oy",
+            price: "600,000 so'm",
+            description: "Grammatika kursining onlayn versiyasi — zoom orqali jonli darslar va individual yondashuv.",
             icon: <Clock className="text-blue-500" size={32} />,
+            level: "A2-B2",
+            color: "bg-blue-100"
+        },
+        {
+            id: 5,
+            title: "Individual arab tili",
+            duration: "Moslashuvchan",
+            price: "Kelishiladi",
+            description: "Faqat siz uchun tuzilgan shaxsiy dastur. Ustoz bilan to'liq individual darslar.",
+            icon: <UserPlus className="text-blue-500" size={32} />,
             level: "Barcha",
             color: "bg-blue-100"
         }
@@ -56,7 +66,7 @@ export default function Courses() {
                     </p>
                 </div>
 
-                <div className="grid gap-6 md:gap-8 md:grid-cols-2">
+                <div className="grid gap-6 md:gap-8 md:grid-cols-2 lg:grid-cols-3">
                     {courses.map((course, index) => (
                         <div
                             key={course.id}
