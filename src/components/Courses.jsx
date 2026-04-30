@@ -5,8 +5,8 @@ export default function Courses() {
         {
             id: 1,
             title: "Arab tili fonetikasi",
-            duration: "2 oy",
-            price: "500,000 so'm",
+            duration: "4 oy",
+            price: "",
             description: "Arab tilining to'g'ri talaffuzi, harflar va tovushlarni mukammal o'rganish uchun mo'ljallangan kurs.",
             icon: <BookOpen className="text-blue-500" size={32} />,
             level: "A1",
@@ -14,39 +14,59 @@ export default function Courses() {
         },
         {
             id: 2,
-            title: "Arab tili grammatikasi",
-            duration: "4 oy",
-            price: "700,000 so'm",
-            description: "Arab tili grammatikasini chuqur o'rganish: ot, fe'l, gap tuzilishi va boshqa qoidalar.",
+            title: "Arab tili grammatikasi A1",
+            duration: "2.5 oy",
+            price: "",
+            description: "Arab tili grammatikasining boshlang'ich darajasi. Asosiy qoidalar va gap tuzilishi.",
             icon: <Users className="text-blue-500" size={32} />,
-            level: "A2-B2",
-            color: "bg-blue-100"
-        },
-        {
-            id: 3,
-            title: "Online arab tili fonetikasi",
-            duration: "2 oy",
-            price: "400,000 so'm",
-            description: "Fonetika kursining onlayn versiyasi — uydan turib qulay va samarali o'rganish imkoniyati.",
-            icon: <MessageCircle className="text-blue-500" size={32} />,
             level: "A1",
             color: "bg-blue-100"
         },
         {
-            id: 4,
-            title: "Online arab tili grammatikasi",
+            id: 3,
+            title: "Arab tili grammatikasi A2",
             duration: "4 oy",
-            price: "600,000 so'm",
-            description: "Grammatika kursining onlayn versiyasi — zoom orqali jonli darslar va individual yondashuv.",
+            price: "",
+            description: "Arab tili grammatikasining elementar darajasi. Murakkab gap tuzilmalari va qoidalar.",
+            icon: <MessageCircle className="text-blue-500" size={32} />,
+            level: "A2",
+            color: "bg-blue-100"
+        },
+        {
+            id: 4,
+            title: "Arab tili grammatikasi B1",
+            duration: "6 oy",
+            price: "",
+            description: "Arab tili grammatikasining o'rta darajasi. Chuqur grammatik tuzilmalar va tahlil.",
             icon: <Clock className="text-blue-500" size={32} />,
-            level: "A2-B2",
+            level: "B1",
             color: "bg-blue-100"
         },
         {
             id: 5,
+            title: "Arab tili grammatikasi B2",
+            duration: "8 oy",
+            price: "",
+            description: "Arab tili grammatikasining yuqori o'rta darajasi. Professional darajadagi grammatika.",
+            icon: <BookOpen className="text-blue-500" size={32} />,
+            level: "B2",
+            color: "bg-blue-100"
+        },
+        {
+            id: 6,
+            title: "Arab tili grammatikasi C1",
+            duration: "12 oy",
+            price: "",
+            description: "Arab tili grammatikasining ilg'or darajasi. Mutaxassis darajasida grammatika va uslubiyat.",
+            icon: <Users className="text-blue-500" size={32} />,
+            level: "C1",
+            color: "bg-blue-100"
+        },
+        {
+            id: 7,
             title: "Individual arab tili",
             duration: "Moslashuvchan",
-            price: "Kelishiladi",
+            price: "",
             description: "Faqat siz uchun tuzilgan shaxsiy dastur. Ustoz bilan to'liq individual darslar.",
             icon: <UserPlus className="text-blue-500" size={32} />,
             level: "Barcha",
@@ -93,9 +113,6 @@ export default function Courses() {
                                     <div className="flex items-center gap-1 group-hover:scale-110 transition-transform">
                                         <Clock size={16} />
                                         <span>{course.duration}</span>
-                                    </div>
-                                    <div className="flex items-center gap-1">
-                                        <span className="font-semibold text-green-600 group-hover:scale-110 transition-transform">{course.price}</span>
                                     </div>
                                 </div>
 
